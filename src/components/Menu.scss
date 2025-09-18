@@ -1,0 +1,76 @@
+.menu{
+    position: absolute;
+    width: 100%;
+    height: 40px;
+    background-color: rgb(159 255 91);
+    box-shadow: 1px 1px 10px 2px black;
+    &__content{
+        width: 100%;
+        height: 100%;
+        display: flex;
+    }
+    &__part{
+        position: relative;
+        width: 25%;
+        text-align: center;
+    }
+    &__setup{
+        position: relative;
+        width: 30px;
+        height: 30px;
+        // border-radius: 50%;
+        // background-color: rgb(47, 0, 255);
+        position: absolute;
+        right: 50px;
+        margin: 5px;
+        cursor: pointer;
+    }
+}
+
+
+.panel-setup{
+    position: relative;
+    width: 200px;
+    box-shadow: 5px 5px 10px 0px black;
+    background-color: white;
+    z-index: 100;
+    
+    &_position-one{
+        position: absolute;
+        right: 0;
+        top: 10px;
+    }
+    
+    &_position-two{
+        position: absolute;
+        right: 150px;
+        top: 10px;
+    }
+    
+    &__content{
+        margin: 30px auto;
+        width: 80%;
+    }
+    &__item{
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 1.3rem;
+        list-style: none;
+        margin-top: 10px;
+        position: relative;
+    }
+
+    &__item:hover{
+        background-color: rgb(221, 239, 239);
+    }
+}
+
+.icon-setting{
+    width: 30px;
+    height: 30px;
+    transition: transform .5s ease-in;
+}
+
+.icon-setting:hover{
+    transform: rotate(90deg);
+}
+

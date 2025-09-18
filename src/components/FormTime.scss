@@ -1,0 +1,19 @@
+.inputs{
+    font-size: 4rem;
+    text-align: center;
+    &__colon{
+        margin: 0 17px;
+    }
+    &__input{
+        font-size: 4rem;
+        width: 65px;
+        background-color: rgb(221, 221, 221);
+        border: none;
+    }
+    &__input:focus{
+        outline: none;
+    }
+}
+
+
+

@@ -1,0 +1,62 @@
+.page {
+    width: 100%;
+    min-height: 800px;
+    position: relative;
+    background-color: white;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.panel {
+    width: 100%;
+    min-height: 500px;
+    background-color: rgb(221, 221, 221);
+    overflow: hidden;
+    border-radius: 0px 0px 10px 10px;
+    box-shadow: 1px 1px 10px 1px black;
+}
+
+.topic-light{
+    background-color: rgb(255, 255, 255);
+
+    .menu{
+        background-color: rgb(159 255 91);
+    }
+
+    .scale__progress{
+        accent-color: rgb(13, 255, 0);
+    }
+
+    .but__item{
+        background-color: rgb(159, 255, 91);
+    }
+
+    .but__item:hover{
+        background-color: rgb(141, 227, 80);
+    }
+}
+
+
+.topic-dark{
+    background-color: rgb(0, 0, 0);
+    
+    .menu{
+        background-color: rgb(204, 75, 20);
+    }
+    
+    .scale__progress{
+        accent-color: rgb(217, 65, 0);
+    }
+
+    .but__item{
+        background-color: rgb(190, 85, 40);
+    }
+
+    .but__item:hover{
+        background-color: rgb(171, 77, 37);
+    }
+
+}

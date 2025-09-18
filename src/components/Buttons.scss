@@ -1,0 +1,28 @@
+.but{
+    margin: 50px 0;
+    text-align: center;
+    
+    &__item{
+        padding: 20px 30px;
+        font-size: 2rem;
+        border: none;
+        background-color: rgb(159, 255, 91);
+        cursor: pointer;
+        border-radius: 20px;
+    }
+    &__item:hover{
+        background-color: rgb(141, 227, 80);
+    }
+
+    &__label{
+        display: block;
+        padding: 20px 30px;
+        font-size: 1.4rem;
+        margin-right: 20px;
+    }
+
+    &__check{
+        margin-left: 15px;
+        cursor: pointer;
+    }
+}

@@ -1,0 +1,36 @@
+.time{
+    width: 320px;
+    margin: 100px auto;
+}
+
+.scale{
+    margin-top: 50px;
+    width: 100%;
+    height: 20px;
+    &__progress{
+        width: 100%;
+        accent-color: rgb(13, 255, 0);
+    }
+   
+}
+
+.time-end{
+    accent-color: rgb(144, 0, 0);
+}
+
+
+
+
+
+
+.font-v2{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.font-v1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.font-v3{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
